@@ -1,3 +1,4 @@
+/* Drawing layout: 43 physical keys, including encoder press at index 15. */
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
