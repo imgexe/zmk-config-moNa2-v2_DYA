@@ -133,12 +133,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   NUM:
-  - /
+  - KP DIVIDE
   - '7'
   - '8'
   - '9'
-  - +
-  - '*'
+  - KP PLUS
+  - KP MULTIPLY
   - F1
   - F2
   - F3
@@ -147,10 +147,10 @@ layers:
   - '4'
   - '5'
   - '6'
-  - '-'
+  - KP MINUS
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - /
+  - KP DIVIDE
   - F5
   - F6
   - F7
@@ -159,7 +159,7 @@ layers:
   - '1'
   - '2'
   - '3'
-  - '='
+  - _
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '%'
