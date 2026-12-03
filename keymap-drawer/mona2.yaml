@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - FN_W
+  - '&mkp MB3'
   - SCROLL
   - H
   - J
@@ -60,7 +60,7 @@ layers:
   - D
   - F
   - G
-  - FN_M
+  - '&mkp MB3'
   - SCROLL
   - H
   - J
@@ -237,7 +237,7 @@ layers:
   - RIGHT ARROW
   - PAGE DOWN
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - FN_W
   - Alt+Sft+TAB
   - Alt+TAB
   - Ctl+Gui+LEFT ARROW
@@ -281,7 +281,7 @@ layers:
   - RIGHT ARROW
   - PAGE DOWN
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - FN_M
   - Gui+Sft+`
   - Gui+`
   - Ctl+LEFT ARROW
@@ -368,8 +368,8 @@ layers:
   - Ctl+D
   - Ctl+F
   - Ctl+T
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -390,7 +390,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -412,8 +412,8 @@ layers:
   - Gui+D
   - Gui+F
   - Gui+T
-  - {type: held}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -434,7 +434,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
