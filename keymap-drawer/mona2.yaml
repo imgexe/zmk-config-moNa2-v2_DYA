@@ -17,12 +17,12 @@ layers:
   - F
   - G
   - '&mkp MB3'
-  - SCROLL
+  - ;
   - H
   - J
   - K
   - L
-  - ;
+  - SCROLL
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
@@ -61,12 +61,12 @@ layers:
   - F
   - G
   - '&mkp MB3'
-  - SCROLL
+  - ;
   - H
   - J
   - K
   - L
-  - ;
+  - SCROLL
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
@@ -325,12 +325,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&mkp MB1'
   - '&mkp MB2'
   - '&mkp MB3'
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
