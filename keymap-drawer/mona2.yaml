@@ -17,7 +17,7 @@ layers:
   - F
   - G
   - '&mkp MB3'
-  - ;
+  - FN_W
   - H
   - J
   - K
@@ -61,7 +61,7 @@ layers:
   - F
   - G
   - '&mkp MB3'
-  - ;
+  - FN_M
   - H
   - J
   - K
@@ -358,11 +358,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - MUTE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - VOL DN
   - VOL UP
-  - PREV
-  - NEXT
+  - MUTE
   - Ctl+A
   - Ctl+S
   - Ctl+D
@@ -372,9 +372,9 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - PREV
   - PP
+  - NEXT
   - Ctl+Z
   - Ctl+X
   - Ctl+C
@@ -390,7 +390,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -402,11 +402,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - MUTE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - VOL DN
   - VOL UP
-  - PREV
-  - NEXT
+  - MUTE
   - Gui+A
   - Gui+S
   - Gui+D
@@ -416,9 +416,9 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - PREV
   - PP
+  - NEXT
   - Gui+Z
   - Gui+X
   - Gui+C
@@ -434,7 +434,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -474,16 +474,16 @@ layers:
   - ''
   - ''
   - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - BT CLR
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
   FREE:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
