@@ -22,7 +22,7 @@ layers:
   - J
   - K
   - L
-  - SCROLL
+  - {t: ':', h: SCROLL}
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
@@ -66,7 +66,7 @@ layers:
   - J
   - K
   - L
-  - SCROLL
+  - {t: ':', h: SCROLL}
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
