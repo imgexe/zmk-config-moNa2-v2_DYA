@@ -159,7 +159,7 @@ layers:
   - '1'
   - '2'
   - '3'
-  - _
+  - '='
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '%'
